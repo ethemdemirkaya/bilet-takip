@@ -398,7 +398,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-11-28"
     },
     "biletinial:diktat-dt@2026-12-04T20:00": {
       "event": {
@@ -438,7 +438,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-11-28"
     },
     "biletinial:diktat-dt@2026-12-05T15:00": {
       "event": {
@@ -478,7 +478,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-11-28"
     },
     "biletinial:diktat-dt@2026-12-05T20:00": {
       "event": {
@@ -518,7 +518,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-11-28"
     },
     "biletinial:dogu-demirkol-stand-up-gosterisi@2026-12-13T20:00": {
       "event": {
@@ -1528,6 +1528,26 @@
       "first_seen": "2026-11-22",
       "last_seen": "2026-11-26"
     },
+    "biletinial:mechul-pasa@2027-01-15T23:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "mechul-pasa@2027-01-15T23:00",
+        "title": "Meçhul Paşa",
+        "venue": "Kayseri Kadir Has Kongre Merkezi",
+        "date": "2027-01-15T23:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/mechul-pasa",
+        "tiers": {
+          "En uygun bilet": 109600
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 109600
+      },
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28"
+    },
     "biletinial:ozel-bir-gun-@2026-12-26T19:30": {
       "event": {
         "source": "Biletinial",
@@ -2273,7 +2293,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 267,
+      "consecutive_failures": 268,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -2281,13 +2301,13 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 44,
+      "last_count": 39,
       "last_error": null
     },
     "Biletix": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 10,
+      "last_count": 9,
       "last_error": null
     }
   },
