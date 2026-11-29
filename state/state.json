@@ -18,7 +18,7 @@
         "En uygun bilet": 135000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:7-kocali-hurmuz-muzikali@2027-01-22T20:30": {
       "event": {
@@ -138,7 +138,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T13:00": {
       "event": {
@@ -158,7 +158,7 @@
         "En uygun bilet": 60000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T15:00": {
       "event": {
@@ -178,7 +178,7 @@
         "En uygun bilet": 60000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T16:00": {
       "event": {
@@ -218,7 +218,7 @@
         "En uygun bilet": 60000
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T18:00": {
       "event": {
@@ -278,7 +278,7 @@
         "En uygun bilet": 40000
       },
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:bir-garip-orhan-veli@2026-12-27T19:00": {
       "event": {
@@ -298,27 +298,7 @@
         "En uygun bilet": 40000
       },
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28"
-    },
-    "biletinial:deli-bayrami-cat-kapi@2026-11-28T19:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "deli-bayrami-cat-kapi@2026-11-28T19:00",
-        "title": "Deli Bayramı",
-        "venue": "Çat Kapı Sahne",
-        "date": "2026-11-28T19:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/deli-bayrami-cat-kapi",
-        "tiers": {
-          "En uygun bilet": 35000
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 35000
-      },
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:deli-bayrami-cat-kapi@2026-12-05T19:00": {
       "event": {
@@ -338,7 +318,7 @@
         "En uygun bilet": 35000
       },
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:deli-bayrami-cat-kapi@2026-12-06T19:00": {
       "event": {
@@ -358,7 +338,7 @@
         "En uygun bilet": 35000
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:diktat-dt@2026-12-03T20:00": {
       "event": {
@@ -398,7 +378,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:diktat-dt@2026-12-04T20:00": {
       "event": {
@@ -438,7 +418,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:diktat-dt@2026-12-05T15:00": {
       "event": {
@@ -478,7 +458,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:diktat-dt@2026-12-05T20:00": {
       "event": {
@@ -518,7 +498,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:dogu-demirkol-stand-up-gosterisi@2026-12-13T20:00": {
       "event": {
@@ -538,7 +518,7 @@
         "En uygun bilet": 150000
       },
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:dogu-demirkol-stand-up-gosterisi@2026-12-13T23:00": {
       "event": {
@@ -578,7 +558,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:haybeden-gercekustu-ask-kyb@2026-12-20T20:00": {
       "event": {
@@ -598,7 +578,7 @@
         "En uygun bilet": 72000
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:haybeden-gercekustu-ask-kyb@2026-12-20T23:00": {
       "event": {
@@ -638,7 +618,7 @@
         "En uygun bilet": 57200
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T15:00": {
       "event": {
@@ -658,7 +638,7 @@
         "En uygun bilet": 57200
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T16:00": {
       "event": {
@@ -698,7 +678,7 @@
         "En uygun bilet": 57200
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T18:00": {
       "event": {
@@ -758,7 +738,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-22T23:00": {
       "event": {
@@ -798,7 +778,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-23T23:00": {
       "event": {
@@ -838,7 +818,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-24T23:00": {
       "event": {
@@ -878,7 +858,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-25T23:00": {
       "event": {
@@ -918,7 +898,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-26T18:00": {
       "event": {
@@ -958,7 +938,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-26T23:00": {
       "event": {
@@ -980,26 +960,6 @@
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28"
     },
-    "biletinial:karsu-konseri@2026-11-28T00:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "karsu-konseri@2026-11-28T00:00",
-        "title": "Karsu",
-        "venue": "Kayseri Erciyes Kültür Merkezi",
-        "date": "2026-11-28T00:00:00+03:00",
-        "category": "Konser",
-        "url": "https://biletinial.com/tr-tr/muzik/karsu-konseri",
-        "tiers": {
-          "En uygun bilet": 145000
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 145000
-      },
-      "first_seen": "2026-09-25",
-      "last_seen": "2026-11-25"
-    },
     "biletinial:kayip-renkler-dt@2026-12-16T11:00": {
       "event": {
         "source": "Biletinial",
@@ -1018,239 +978,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
-    },
-    "biletinial:kayseride-buyuk-cocuk-senligi@2026-11-28T13:30": {
-      "event": {
-        "source": "Biletinial",
-        "id": "kayseride-buyuk-cocuk-senligi@2026-11-28T13:30",
-        "title": "Kayseri'de Büyük Çocuk Şenliği",
-        "venue": "Kayseri Kültür Merkezi I. Alaeddin Keykubat Salonu",
-        "date": "2026-11-28T13:30:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/kayseride-buyuk-cocuk-senligi",
-        "tiers": {
-          "En uygun bilet": 33600
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 33600
-      },
-      "first_seen": "2026-10-22",
-      "last_seen": "2026-11-28"
-    },
-    "biletinial:kayseride-buyuk-cocuk-senligi@2026-11-28T15:30": {
-      "event": {
-        "source": "Biletinial",
-        "id": "kayseride-buyuk-cocuk-senligi@2026-11-28T15:30",
-        "title": "Kayseri'de Büyük Çocuk Şenliği",
-        "venue": "Kayseri Kültür Merkezi I. Alaeddin Keykubat Salonu",
-        "date": "2026-11-28T15:30:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/kayseride-buyuk-cocuk-senligi",
-        "tiers": {
-          "En uygun bilet": 33600
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 33600
-      },
-      "first_seen": "2026-10-22",
-      "last_seen": "2026-11-28"
-    },
-    "biletinial:kayseride-buyuk-cocuk-senligi@2026-11-28T16:30": {
-      "event": {
-        "source": "Biletinial",
-        "id": "kayseride-buyuk-cocuk-senligi@2026-11-28T16:30",
-        "title": "Kayseri'de Büyük Çocuk Şenliği",
-        "venue": "Kayseri Kültür Merkezi I. Alaeddin Keykubat Salonu",
-        "date": "2026-11-28T16:30:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/kayseride-buyuk-cocuk-senligi",
-        "tiers": {
-          "En uygun bilet": 33600
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 33600
-      },
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22"
-    },
-    "biletinial:kayseride-buyuk-cocuk-senligi@2026-11-28T18:30": {
-      "event": {
-        "source": "Biletinial",
-        "id": "kayseride-buyuk-cocuk-senligi@2026-11-28T18:30",
-        "title": "Kayseri'de Büyük Çocuk Şenliği",
-        "venue": "Kayseri Kültür Merkezi I. Alaeddin Keykubat Salonu",
-        "date": "2026-11-28T18:30:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/kayseride-buyuk-cocuk-senligi",
-        "tiers": {
-          "En uygun bilet": 33600
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 33600
-      },
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22"
-    },
-    "biletinial:kayseride-buyuk-cocuk-senligi@2026-11-28T19:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "kayseride-buyuk-cocuk-senligi@2026-11-28T19:00",
-        "title": "Kayseri'de Büyük Çocuk Şenliği",
-        "venue": "Kayseri Kültür Merkezi I. Alaeddin Keykubat Salonu",
-        "date": "2026-11-28T19:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/kayseride-buyuk-cocuk-senligi",
-        "tiers": {
-          "En uygun bilet": 33600
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 33600
-      },
-      "first_seen": "2026-10-22",
-      "last_seen": "2026-11-28"
-    },
-    "biletinial:kayseride-buyuk-cocuk-senligi@2026-11-28T22:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "kayseride-buyuk-cocuk-senligi@2026-11-28T22:00",
-        "title": "Kayseri'de Büyük Çocuk Şenliği",
-        "venue": "Kayseri Kültür Merkezi I. Alaeddin Keykubat Salonu",
-        "date": "2026-11-28T22:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/kayseride-buyuk-cocuk-senligi",
-        "tiers": {
-          "En uygun bilet": 33600
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 33600
-      },
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22"
-    },
-    "biletinial:kesanli-ali-destani-kayseri-dt@2026-11-28T15:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "kesanli-ali-destani-kayseri-dt@2026-11-28T15:00",
-        "title": "KEŞANLI ALİ DESTANI - KAYSERİ DT",
-        "venue": "Kayseri Devlet Tiyatrosu Sahnesi",
-        "date": "2026-11-28T15:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/kesanli-ali-destani-kayseri-dt",
-        "tiers": {},
-        "sold_out": true
-      },
-      "reference": {
-        "En uygun bilet": 7001
-      },
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-11-28"
-    },
-    "biletinial:kesanli-ali-destani-kayseri-dt@2026-11-28T18:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "kesanli-ali-destani-kayseri-dt@2026-11-28T18:00",
-        "title": "KEŞANLI ALİ DESTANI - KAYSERİ DT",
-        "venue": "Kayseri Devlet Tiyatrosu Sahnesi",
-        "date": "2026-11-28T18:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/kesanli-ali-destani-kayseri-dt",
-        "tiers": {},
-        "sold_out": true
-      },
-      "reference": {
-        "En uygun bilet": 7001
-      },
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-28"
-    },
-    "biletinial:kesanli-ali-destani-kayseri-dt@2026-11-28T20:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "kesanli-ali-destani-kayseri-dt@2026-11-28T20:00",
-        "title": "KEŞANLI ALİ DESTANI - KAYSERİ DT",
-        "venue": "Kayseri Devlet Tiyatrosu Sahnesi",
-        "date": "2026-11-28T20:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/kesanli-ali-destani-kayseri-dt",
-        "tiers": {},
-        "sold_out": true
-      },
-      "reference": {
-        "En uygun bilet": 7001
-      },
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-11-28"
-    },
-    "biletinial:kesanli-ali-destani-kayseri-dt@2026-11-28T23:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "kesanli-ali-destani-kayseri-dt@2026-11-28T23:00",
-        "title": "KEŞANLI ALİ DESTANI - KAYSERİ DT",
-        "venue": "Kayseri Devlet Tiyatrosu Sahnesi",
-        "date": "2026-11-28T23:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/kesanli-ali-destani-kayseri-dt",
-        "tiers": {},
-        "sold_out": true
-      },
-      "reference": {
-        "En uygun bilet": 7001
-      },
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-28"
-    },
-    "biletinial:kuvayi-milliye-destani-hop@2026-11-28T19:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "kuvayi-milliye-destani-hop@2026-11-28T19:00",
-        "title": "Kuvayi Milliye Destanı",
-        "venue": "Kayseri İl Kültür Merkezi",
-        "date": "2026-11-28T19:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/kuvayi-milliye-destani-hop",
-        "tiers": {
-          "En uygun bilet": 67200
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 67200
-      },
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-19"
-    },
-    "biletinial:kuvayi-milliye-destani-hop@2026-11-28T22:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "kuvayi-milliye-destani-hop@2026-11-28T22:00",
-        "title": "Kuvayi Milliye Destanı",
-        "venue": "Kayseri İl Kültür Merkezi",
-        "date": "2026-11-28T22:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/kuvayi-milliye-destani-hop",
-        "tiers": {
-          "En uygun bilet": 67200
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 67200
-      },
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-18"
+      "last_seen": "2026-11-29"
     },
     "biletinial:kuvayi-milliye-destani-hop@2026-11-29T19:00": {
       "event": {
@@ -1330,7 +1058,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-11-29"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-11T20:00": {
       "event": {
@@ -1370,7 +1098,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-11-29"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-12T15:00": {
       "event": {
@@ -1410,7 +1138,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-11-29"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-12T20:00": {
       "event": {
@@ -1450,7 +1178,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-11-29"
     },
     "biletinial:masal-gulleri-kayseri-dt@2026-11-29T14:00": {
       "event": {
@@ -1468,7 +1196,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:masal-gulleri-kayseri-dt@2026-11-29T17:00": {
       "event": {
@@ -1506,7 +1234,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:masal-gulleri-kayseri-dt@2026-12-09T14:00": {
       "event": {
@@ -1527,6 +1255,26 @@
       },
       "first_seen": "2026-11-22",
       "last_seen": "2026-11-26"
+    },
+    "biletinial:mechul-pasa@2027-01-15T20:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "mechul-pasa@2027-01-15T20:00",
+        "title": "Meçhul Paşa",
+        "venue": "Kayseri Kadir Has Kongre Merkezi",
+        "date": "2027-01-15T20:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/mechul-pasa",
+        "tiers": {
+          "En uygun bilet": 109600
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 109600
+      },
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29"
     },
     "biletinial:mechul-pasa@2027-01-15T23:00": {
       "event": {
@@ -1566,7 +1314,7 @@
         "En uygun bilet": 33600
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:ozel-bir-gun-@2026-12-26T22:30": {
       "event": {
@@ -1646,7 +1394,7 @@
         "En uygun bilet": 38400
       },
       "first_seen": "2026-11-01",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:pinokyo-cocuk-oyunu-@2026-11-29T20:00": {
       "event": {
@@ -1666,7 +1414,7 @@
         "En uygun bilet": 38400
       },
       "first_seen": "2026-11-01",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:sahane-pazar-sahnede@2026-12-23T20:30": {
       "event": {
@@ -1686,7 +1434,7 @@
         "En uygun bilet": 90000
       },
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:sahane-pazar-sahnede@2026-12-23T23:30": {
       "event": {
@@ -1728,26 +1476,6 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-16"
     },
-    "biletinial:simyaci@2026-12-07T23:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "simyaci@2026-12-07T23:00",
-        "title": "Simyacı",
-        "venue": "Kayseri Kültür Merkezi",
-        "date": "2026-12-07T23:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/simyaci",
-        "tiers": {
-          "En uygun bilet": 75000
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 75000
-      },
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-11-14"
-    },
     "biletinial:sirk-atesi@2026-12-06T14:00": {
       "event": {
         "source": "Biletinial",
@@ -1766,7 +1494,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletinial:sirk-atesi@2026-12-06T17:00": {
       "event": {
@@ -1806,29 +1534,7 @@
         "En uygun bilet": 28000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-28"
-    },
-    "biletix:5ADBS": {
-      "event": {
-        "source": "Biletix",
-        "id": "5ADBS",
-        "title": "Emre Aydın",
-        "venue": "EKM Erciyes Kültür Merkezi",
-        "date": "2026-11-28T17:30:00Z",
-        "category": "Konser",
-        "url": "https://www.biletix.com/etkinlik/5ADBS/TURKIYE/tr",
-        "tiers": {},
-        "sold_out": false
-      },
-      "reference": {
-        "1. Kategori": 170000,
-        "2. Kategori": 140000,
-        "3. Kategori": 110000,
-        "4. Kategori": 80000,
-        "Protokol": 200000
-      },
-      "first_seen": "2026-09-25",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletix:5ADBV": {
       "event": {
@@ -1856,7 +1562,7 @@
         "Protokol": 200000
       },
       "first_seen": "2026-09-25",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletix:5CHME": {
       "event": {
@@ -1876,7 +1582,7 @@
         "1. Kategori": 45800
       },
       "first_seen": "2026-10-05",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletix:5KS04": {
       "event": {
@@ -1900,7 +1606,7 @@
         "4. Kategori": 150000
       },
       "first_seen": "2026-10-16",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletix:5OSAP": {
       "event": {
@@ -1920,7 +1626,7 @@
         "Genel Giriş": 80000
       },
       "first_seen": "2026-09-25",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletix:5R529": {
       "event": {
@@ -2040,7 +1746,7 @@
         "Genel Giriş": 30000
       },
       "first_seen": "2026-10-31",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletix:5R540": {
       "event": {
@@ -2205,7 +1911,7 @@
         "VIP Bistro": 700000
       },
       "first_seen": "2026-09-25",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletix:5YHE2": {
       "event": {
@@ -2227,7 +1933,7 @@
         "VIP": 150000
       },
       "first_seen": "2026-10-09",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletix:5YHE3": {
       "event": {
@@ -2253,7 +1959,7 @@
         "VIP Bistro": 650000
       },
       "first_seen": "2026-11-10",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     "biletix:6JB01": {
       "event": {
@@ -2283,7 +1989,7 @@
         "VIP": 167250
       },
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     }
   },
   "initialized_sources": [
@@ -2293,7 +1999,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 268,
+      "consecutive_failures": 269,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
