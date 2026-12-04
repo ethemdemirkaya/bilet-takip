@@ -98,7 +98,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     "biletinial:agustos-parki-dt@2026-12-27T17:00": {
       "event": {
@@ -138,7 +138,7 @@
         "En uygun bilet": 100000
       },
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-04"
     },
     "biletinial:ahududu-ss@2027-03-28T23:30": {
       "event": {
@@ -300,6 +300,26 @@
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04"
     },
+    "biletinial:bir-delinin-hatira-defteri-catkapi-@2027-01-16T22:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "bir-delinin-hatira-defteri-catkapi-@2027-01-16T22:00",
+        "title": "Bir Delinin Hatıra Defteri",
+        "venue": "Çat Kapı Sahne",
+        "date": "2027-01-16T22:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/bir-delinin-hatira-defteri-catkapi-",
+        "tiers": {
+          "En uygun bilet": 40000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 40000
+      },
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
     "biletinial:bir-delinin-hatira-defteri-catkapi-@2027-01-17T19:00": {
       "event": {
         "source": "Biletinial",
@@ -307,6 +327,26 @@
         "title": "Bir Delinin Hatıra Defteri",
         "venue": "Çat Kapı Sahne",
         "date": "2027-01-17T19:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/bir-delinin-hatira-defteri-catkapi-",
+        "tiers": {
+          "En uygun bilet": 40000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 40000
+      },
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
+    "biletinial:bir-delinin-hatira-defteri-catkapi-@2027-01-17T22:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "bir-delinin-hatira-defteri-catkapi-@2027-01-17T22:00",
+        "title": "Bir Delinin Hatıra Defteri",
+        "venue": "Çat Kapı Sahne",
+        "date": "2027-01-17T22:00:00+03:00",
         "category": "Tiyatro",
         "url": "https://biletinial.com/tr-tr/tiyatro/bir-delinin-hatira-defteri-catkapi-",
         "tiers": {
@@ -538,7 +578,7 @@
         "En uygun bilet": 150000
       },
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-04"
     },
     "biletinial:dogu-demirkol-stand-up-gosterisi@2026-12-13T23:00": {
       "event": {
@@ -578,7 +618,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     "biletinial:golgenin-cani-kayseri-dt@2026-12-15T14:00": {
       "event": {
@@ -1009,16 +1049,14 @@
         "date": "2026-12-16T11:00:00+03:00",
         "category": "Tiyatro",
         "url": "https://biletinial.com/tr-tr/tiyatro/kayip-renkler-dt",
-        "tiers": {
-          "En uygun bilet": 7001
-        },
-        "sold_out": false
+        "tiers": {},
+        "sold_out": true
       },
       "reference": {
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     "biletinial:kayip-renkler-dt@2026-12-16T14:00": {
       "event": {
@@ -1207,16 +1245,14 @@
         "date": "2026-12-09T11:00:00+03:00",
         "category": "Tiyatro",
         "url": "https://biletinial.com/tr-tr/tiyatro/masal-gulleri-kayseri-dt",
-        "tiers": {
-          "En uygun bilet": 7001
-        },
-        "sold_out": false
+        "tiers": {},
+        "sold_out": true
       },
       "reference": {
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-04"
     },
     "biletinial:masal-gulleri-kayseri-dt@2026-12-09T14:00": {
       "event": {
@@ -1254,7 +1290,7 @@
         "En uygun bilet": 109600
       },
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     "biletinial:mechul-pasa@2027-01-15T23:00": {
       "event": {
@@ -1334,7 +1370,7 @@
         "En uygun bilet": 90000
       },
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     "biletinial:sahane-pazar-sahnede@2026-12-23T23:30": {
       "event": {
@@ -1414,6 +1450,26 @@
         "En uygun bilet": 28000
       },
       "first_seen": "2026-11-17",
+      "last_seen": "2026-12-04"
+    },
+    "biletinial:yeni-turku-fthaydnypm@2027-02-05T20:30": {
+      "event": {
+        "source": "Biletinial",
+        "id": "yeni-turku-fthaydnypm@2027-02-05T20:30",
+        "title": "Yeni Türkü Konseri",
+        "venue": "Kayseri Kadir Has Kongre Merkezi",
+        "date": "2027-02-05T20:30:00+03:00",
+        "category": "Konser",
+        "url": "https://biletinial.com/tr-tr/muzik/yeni-turku-fthaydnypm",
+        "tiers": {
+          "En uygun bilet": 175000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 175000
+      },
+      "first_seen": "2026-12-04",
       "last_seen": "2026-12-04"
     },
     "biletinial:yeni-turku-fthaydnypm@2027-02-05T23:30": {
@@ -1871,7 +1927,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 278,
+      "consecutive_failures": 279,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
