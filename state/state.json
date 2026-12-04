@@ -58,7 +58,7 @@
         "En uygun bilet": 135000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-12-04"
     },
     "biletinial:7-kocali-hurmuz-muzikali@2027-01-22T23:30": {
       "event": {
@@ -498,7 +498,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     "biletinial:diktat-dt@2026-12-05T18:00": {
       "event": {
@@ -538,7 +538,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     "biletinial:diktat-dt@2026-12-05T23:00": {
       "event": {
@@ -678,7 +678,7 @@
         "En uygun bilet": 72000
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-04"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T13:00": {
       "event": {
@@ -1430,7 +1430,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     "biletinial:super-kahramanlar@2026-12-26T12:00": {
       "event": {
@@ -1927,7 +1927,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 279,
+      "consecutive_failures": 280,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1935,7 +1935,7 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 39,
+      "last_count": 38,
       "last_error": null
     },
     "Biletix": {
