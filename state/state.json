@@ -58,7 +58,7 @@
         "En uygun bilet": 135000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:7-kocali-hurmuz-muzikali@2027-01-22T23:30": {
       "event": {
@@ -98,7 +98,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:agustos-parki-dt@2026-12-27T17:00": {
       "event": {
@@ -138,7 +138,7 @@
         "En uygun bilet": 100000
       },
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:ahududu-ss@2027-03-28T23:30": {
       "event": {
@@ -178,7 +178,7 @@
         "En uygun bilet": 60000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T15:00": {
       "event": {
@@ -198,7 +198,7 @@
         "En uygun bilet": 60000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T16:00": {
       "event": {
@@ -238,7 +238,7 @@
         "En uygun bilet": 60000
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T18:00": {
       "event": {
@@ -298,7 +298,7 @@
         "En uygun bilet": 40000
       },
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:bir-delinin-hatira-defteri-catkapi-@2027-01-16T22:00": {
       "event": {
@@ -338,7 +338,7 @@
         "En uygun bilet": 40000
       },
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:bir-delinin-hatira-defteri-catkapi-@2027-01-17T22:00": {
       "event": {
@@ -378,7 +378,7 @@
         "En uygun bilet": 40000
       },
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:bir-garip-orhan-veli@2026-12-27T19:00": {
       "event": {
@@ -398,7 +398,7 @@
         "En uygun bilet": 40000
       },
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:deli-bayrami-cat-kapi@2026-12-05T19:00": {
       "event": {
@@ -418,7 +418,7 @@
         "En uygun bilet": 35000
       },
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:deli-bayrami-cat-kapi@2026-12-06T19:00": {
       "event": {
@@ -438,47 +438,7 @@
         "En uygun bilet": 35000
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-04"
-    },
-    "biletinial:diktat-dt@2026-12-04T20:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "diktat-dt@2026-12-04T20:00",
-        "title": "DİKTAT",
-        "venue": "Kayseri Devlet Tiyatrosu Sahnesi",
-        "date": "2026-12-04T20:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/diktat-dt",
-        "tiers": {
-          "En uygun bilet": 7001
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 7001
-      },
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-12-03"
-    },
-    "biletinial:diktat-dt@2026-12-04T23:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "diktat-dt@2026-12-04T23:00",
-        "title": "DİKTAT",
-        "venue": "Kayseri Devlet Tiyatrosu Sahnesi",
-        "date": "2026-12-04T23:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/diktat-dt",
-        "tiers": {
-          "En uygun bilet": 7001
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 7001
-      },
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:diktat-dt@2026-12-05T15:00": {
       "event": {
@@ -498,7 +458,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:diktat-dt@2026-12-05T18:00": {
       "event": {
@@ -538,7 +498,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:diktat-dt@2026-12-05T23:00": {
       "event": {
@@ -578,7 +538,7 @@
         "En uygun bilet": 150000
       },
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:dogu-demirkol-stand-up-gosterisi@2026-12-13T23:00": {
       "event": {
@@ -618,7 +578,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:golgenin-cani-kayseri-dt@2026-12-15T14:00": {
       "event": {
@@ -678,7 +638,7 @@
         "En uygun bilet": 72000
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T13:00": {
       "event": {
@@ -698,7 +658,7 @@
         "En uygun bilet": 57200
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T15:00": {
       "event": {
@@ -718,7 +678,7 @@
         "En uygun bilet": 57200
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T16:00": {
       "event": {
@@ -758,7 +718,7 @@
         "En uygun bilet": 57200
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T18:00": {
       "event": {
@@ -818,7 +778,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-22T23:00": {
       "event": {
@@ -858,7 +818,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-23T23:00": {
       "event": {
@@ -898,7 +858,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-24T23:00": {
       "event": {
@@ -938,7 +898,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-25T23:00": {
       "event": {
@@ -978,7 +938,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-26T18:00": {
       "event": {
@@ -1018,7 +978,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-26T23:00": {
       "event": {
@@ -1056,7 +1016,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kayip-renkler-dt@2026-12-16T14:00": {
       "event": {
@@ -1094,7 +1054,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-10T23:00": {
       "event": {
@@ -1134,7 +1094,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-11T23:00": {
       "event": {
@@ -1174,7 +1134,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-12T18:00": {
       "event": {
@@ -1214,7 +1174,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-12T23:00": {
       "event": {
@@ -1252,7 +1212,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:masal-gulleri-kayseri-dt@2026-12-09T14:00": {
       "event": {
@@ -1310,7 +1270,7 @@
         "En uygun bilet": 109600
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:ozel-bir-gun-@2026-12-26T19:30": {
       "event": {
@@ -1330,7 +1290,7 @@
         "En uygun bilet": 33600
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:ozel-bir-gun-@2026-12-26T22:30": {
       "event": {
@@ -1370,7 +1330,7 @@
         "En uygun bilet": 90000
       },
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:sahane-pazar-sahnede@2026-12-23T23:30": {
       "event": {
@@ -1410,7 +1370,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:sirk-atesi@2026-12-06T17:00": {
       "event": {
@@ -1450,7 +1410,7 @@
         "En uygun bilet": 28000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:yeni-turku-fthaydnypm@2027-02-05T20:30": {
       "event": {
@@ -1490,7 +1450,7 @@
         "En uygun bilet": 175000
       },
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletix:5ADBV": {
       "event": {
@@ -1518,7 +1478,7 @@
         "Protokol": 200000
       },
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletix:5KS04": {
       "event": {
@@ -1542,7 +1502,7 @@
         "4. Kategori": 150000
       },
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletix:5OSAP": {
       "event": {
@@ -1562,7 +1522,7 @@
         "Genel Giriş": 80000
       },
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletix:5OZHF": {
       "event": {
@@ -1594,7 +1554,7 @@
         "8. Kategori": 70000
       },
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletix:5OZHG": {
       "event": {
@@ -1626,7 +1586,7 @@
         "8. Kategori": 100000
       },
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletix:5R532": {
       "event": {
@@ -1811,7 +1771,7 @@
         "VIP Bistro": 700000
       },
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletix:5YHE3": {
       "event": {
@@ -1837,7 +1797,7 @@
         "VIP Bistro": 650000
       },
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletix:6D715": {
       "event": {
@@ -1861,7 +1821,7 @@
         "3. Kategori": 133200
       },
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletix:6JB01": {
       "event": {
@@ -1891,7 +1851,7 @@
         "VIP": 300000
       },
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletix:6OR16": {
       "event": {
@@ -1917,7 +1877,7 @@
         "Protokol": 175000
       },
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     }
   },
   "initialized_sources": [
@@ -1927,7 +1887,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 280,
+      "consecutive_failures": 281,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1947,5 +1907,5 @@
   },
   "telegram_offset": 770271864,
   "min_drop_percent_override": null,
-  "keepalive": "2026-11-27T19:45:50.331887603Z"
+  "keepalive": "2026-12-05T02:02:54.479448345Z"
 }
