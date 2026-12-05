@@ -158,7 +158,7 @@
         "En uygun bilet": 100000
       },
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T13:00": {
       "event": {
@@ -598,7 +598,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:haybeden-gercekustu-ask-kyb@2026-12-20T20:00": {
       "event": {
@@ -798,7 +798,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-23T20:00": {
       "event": {
@@ -838,7 +838,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-24T20:00": {
       "event": {
@@ -878,7 +878,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-25T20:00": {
       "event": {
@@ -918,7 +918,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-26T15:00": {
       "event": {
@@ -958,7 +958,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-26T20:00": {
       "event": {
@@ -998,7 +998,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "biletinial:kayip-renkler-dt@2026-12-16T11:00": {
       "event": {
@@ -1074,7 +1074,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-05"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-11T20:00": {
       "event": {
@@ -1114,7 +1114,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-05"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-12T15:00": {
       "event": {
@@ -1154,7 +1154,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-05"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-12T20:00": {
       "event": {
@@ -1194,7 +1194,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-05"
     },
     "biletinial:masal-gulleri-kayseri-dt@2026-12-09T11:00": {
       "event": {
@@ -1461,14 +1461,8 @@
         "date": "2026-12-19T17:30:00Z",
         "category": "Konser",
         "url": "https://www.biletix.com/etkinlik/5ADBV/TURKIYE/tr",
-        "tiers": {
-          "1. Kategori": 170000,
-          "2. Kategori": 140000,
-          "3. Kategori": 110000,
-          "4. Kategori": 80000,
-          "Protokol": 200000
-        },
-        "sold_out": false
+        "tiers": {},
+        "sold_out": true
       },
       "reference": {
         "1. Kategori": 170000,
@@ -1887,7 +1881,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 282,
+      "consecutive_failures": 283,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1895,7 +1889,7 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 38,
+      "last_count": 36,
       "last_error": null
     },
     "Biletix": {
