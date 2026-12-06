@@ -438,7 +438,7 @@
         "En uygun bilet": 150000
       },
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "biletinial:dogu-demirkol-stand-up-gosterisi@2026-12-13T23:00": {
       "event": {
@@ -538,7 +538,7 @@
         "En uygun bilet": 72000
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T13:00": {
       "event": {
@@ -974,7 +974,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-11T20:00": {
       "event": {
@@ -1014,7 +1014,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-12T15:00": {
       "event": {
@@ -1054,7 +1054,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2026-12-12T20:00": {
       "event": {
@@ -1094,7 +1094,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "biletinial:masal-gulleri-kayseri-dt@2026-12-09T11:00": {
       "event": {
@@ -1781,7 +1781,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 284,
+      "consecutive_failures": 285,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
