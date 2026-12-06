@@ -598,7 +598,7 @@
         "En uygun bilet": 57200
       },
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T17:00": {
       "event": {
@@ -638,7 +638,7 @@
         "En uygun bilet": 57200
       },
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T20:00": {
       "event": {
@@ -658,7 +658,7 @@
         "En uygun bilet": 57200
       },
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-22T20:00": {
       "event": {
@@ -1130,7 +1130,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-06"
     },
     "biletinial:mechul-pasa@2027-01-15T20:00": {
       "event": {
@@ -1170,7 +1170,7 @@
         "En uygun bilet": 109600
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "biletinial:ozel-bir-gun-@2026-12-26T19:30": {
       "event": {
@@ -1781,7 +1781,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 285,
+      "consecutive_failures": 286,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1789,7 +1789,7 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 35,
+      "last_count": 34,
       "last_error": null
     },
     "Biletix": {
