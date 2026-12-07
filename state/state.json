@@ -138,7 +138,7 @@
         "En uygun bilet": 100000
       },
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "biletinial:ahududu-ss@2027-03-28T23:30": {
       "event": {
@@ -400,6 +400,46 @@
       "first_seen": "2026-11-26",
       "last_seen": "2026-12-07"
     },
+    "biletinial:deli-bayrami-cat-kapi@2026-12-12T19:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "deli-bayrami-cat-kapi@2026-12-12T19:00",
+        "title": "Deli Bayramı",
+        "venue": "Çat Kapı Sahne",
+        "date": "2026-12-12T19:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/deli-bayrami-cat-kapi",
+        "tiers": {
+          "En uygun bilet": 35000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 35000
+      },
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "biletinial:deli-bayrami-cat-kapi@2026-12-13T19:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "deli-bayrami-cat-kapi@2026-12-13T19:00",
+        "title": "Deli Bayramı",
+        "venue": "Çat Kapı Sahne",
+        "date": "2026-12-13T19:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/deli-bayrami-cat-kapi",
+        "tiers": {
+          "En uygun bilet": 35000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 35000
+      },
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
     "biletinial:dogu-demirkol-stand-up-gosterisi@2026-12-13T20:00": {
       "event": {
         "source": "Biletinial",
@@ -418,7 +458,7 @@
         "En uygun bilet": 150000
       },
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "biletinial:dogu-demirkol-stand-up-gosterisi@2026-12-13T23:00": {
       "event": {
@@ -1110,7 +1150,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "biletinial:mechul-pasa@2027-01-15T20:00": {
       "event": {
@@ -1593,6 +1633,30 @@
       "first_seen": "2026-11-10",
       "last_seen": "2026-12-07"
     },
+    "biletix:6BY12": {
+      "event": {
+        "source": "Biletix",
+        "id": "6BY12",
+        "title": "Yeni Türkü",
+        "venue": "Kadir Has Gösteri ve Sanat Merkezi",
+        "date": "2027-02-05T17:30:00Z",
+        "category": "Konser",
+        "url": "https://www.biletix.com/etkinlik/6BY12/TURKIYE/tr",
+        "tiers": {
+          "1. Kategori": 225000,
+          "2. Kategori": 200000,
+          "3. Kategori": 175000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "1. Kategori": 225000,
+        "2. Kategori": 200000,
+        "3. Kategori": 175000
+      },
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
     "biletix:6D715": {
       "event": {
         "source": "Biletix",
@@ -1681,7 +1745,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 288,
+      "consecutive_failures": 289,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1689,13 +1753,13 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 33,
+      "last_count": 35,
       "last_error": null
     },
     "Biletix": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 10,
+      "last_count": 11,
       "last_error": null
     }
   },
