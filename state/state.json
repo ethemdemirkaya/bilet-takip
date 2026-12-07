@@ -58,7 +58,7 @@
         "En uygun bilet": 135000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-07"
     },
     "biletinial:7-kocali-hurmuz-muzikali@2027-01-22T23:30": {
       "event": {
@@ -658,7 +658,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-22T23:00": {
       "event": {
@@ -698,7 +698,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-23T23:00": {
       "event": {
@@ -738,7 +738,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-24T23:00": {
       "event": {
@@ -778,7 +778,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-25T23:00": {
       "event": {
@@ -818,7 +818,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-26T18:00": {
       "event": {
@@ -858,7 +858,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-26T23:00": {
       "event": {
@@ -1681,10 +1681,10 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 287,
+      "consecutive_failures": 288,
       "alerted": true,
       "last_count": 24,
-      "last_error": "HTTP 403 Forbidden: https://www.bubilet.com.tr/kayseri"
+      "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
     },
     "Biletinial": {
       "consecutive_failures": 0,
