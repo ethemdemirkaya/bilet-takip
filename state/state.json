@@ -138,7 +138,7 @@
         "En uygun bilet": 100000
       },
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-09"
     },
     "biletinial:ahududu-ss@2027-03-28T23:30": {
       "event": {
@@ -178,7 +178,7 @@
         "En uygun bilet": 60000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T15:00": {
       "event": {
@@ -198,7 +198,7 @@
         "En uygun bilet": 60000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T16:00": {
       "event": {
@@ -238,7 +238,7 @@
         "En uygun bilet": 60000
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T18:00": {
       "event": {
@@ -1190,7 +1190,7 @@
         "En uygun bilet": 109600
       },
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-09"
     },
     "biletinial:ozel-bir-gun-@2026-12-26T19:30": {
       "event": {
@@ -1270,7 +1270,7 @@
         "En uygun bilet": 90000
       },
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-09"
     },
     "biletinial:super-kahramanlar@2026-12-26T12:00": {
       "event": {
@@ -1745,7 +1745,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 292,
+      "consecutive_failures": 293,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1753,7 +1753,7 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 35,
+      "last_count": 34,
       "last_error": null
     },
     "Biletix": {
