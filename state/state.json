@@ -389,10 +389,8 @@
         "date": "2026-12-19T14:00:00+03:00",
         "category": "Tiyatro",
         "url": "https://biletinial.com/tr-tr/tiyatro/dt-mutfak-kafesten-bir-kus-uctu",
-        "tiers": {
-          "En uygun bilet": 10001
-        },
-        "sold_out": false
+        "tiers": {},
+        "sold_out": true
       },
       "reference": {
         "En uygun bilet": 10001
@@ -1372,7 +1370,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 303,
+      "consecutive_failures": 304,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1380,7 +1378,7 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 35,
+      "last_count": 34,
       "last_error": null
     },
     "Biletix": {
