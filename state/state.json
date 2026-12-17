@@ -380,6 +380,26 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17"
     },
+    "biletinial:deli-bayrami-cat-kapi@2026-12-18T19:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "deli-bayrami-cat-kapi@2026-12-18T19:00",
+        "title": "Deli Bayramı",
+        "venue": "Çat Kapı Sahne",
+        "date": "2026-12-18T19:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/deli-bayrami-cat-kapi",
+        "tiers": {
+          "En uygun bilet": 35000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 35000
+      },
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
     "biletinial:deli-bayrami-cat-kapi@2026-12-20T19:00": {
       "event": {
         "source": "Biletinial",
@@ -1354,7 +1374,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 306,
+      "consecutive_failures": 307,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
