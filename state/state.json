@@ -320,6 +320,26 @@
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04"
     },
+    "biletinial:bir-delinin-hatira-defteri-duru-sanat@2026-12-26T18:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "bir-delinin-hatira-defteri-duru-sanat@2026-12-26T18:00",
+        "title": "Bir Delinin Hatıra Defteri",
+        "venue": "Tekne Sahne Kültür Merkezi",
+        "date": "2026-12-26T18:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/bir-delinin-hatira-defteri-duru-sanat",
+        "tiers": {
+          "En uygun bilet": 50000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 50000
+      },
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
     "biletinial:bir-garip-orhan-veli@2026-12-26T19:00": {
       "event": {
         "source": "Biletinial",
@@ -1310,6 +1330,204 @@
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-17"
     },
+    "biletix:6FK17": {
+      "event": {
+        "source": "Biletix",
+        "id": "6FK17",
+        "title": "İçimizdeki Şeytan",
+        "venue": "Çat Kapı Sahne",
+        "date": "2027-01-09T17:30:00Z",
+        "category": "Tiyatro",
+        "url": "https://www.biletix.com/etkinlik/6FK17/TURKIYE/tr",
+        "tiers": {
+          "Numarasız": 50000,
+          "Öğrenci": 35000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "Numarasız": 50000,
+        "Öğrenci": 35000
+      },
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "biletix:6FK18": {
+      "event": {
+        "source": "Biletix",
+        "id": "6FK18",
+        "title": "Lady Macbeth",
+        "venue": "Çat Kapı Sahne",
+        "date": "2027-01-09T16:30:00Z",
+        "category": "Tiyatro",
+        "url": "https://www.biletix.com/etkinlik/6FK18/TURKIYE/tr",
+        "tiers": {
+          "Numarasız": 50000,
+          "Öğrenci": 35000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "Numarasız": 50000,
+        "Öğrenci": 35000
+      },
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "biletix:6FK19": {
+      "event": {
+        "source": "Biletix",
+        "id": "6FK19",
+        "title": "Çalıkuşu",
+        "venue": "Çat Kapı Sahne",
+        "date": "2027-01-09T15:00:00Z",
+        "category": "Tiyatro",
+        "url": "https://www.biletix.com/etkinlik/6FK19/TURKIYE/tr",
+        "tiers": {
+          "Numarasız": 50000,
+          "Öğrenci": 35000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "Numarasız": 50000,
+        "Öğrenci": 35000
+      },
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "biletix:6FK20": {
+      "event": {
+        "source": "Biletix",
+        "id": "6FK20",
+        "title": "Kuyucaklı Yusuf Muazzez",
+        "venue": "Çat Kapı Sahne",
+        "date": "2027-01-09T13:00:00Z",
+        "category": "Tiyatro",
+        "url": "https://www.biletix.com/etkinlik/6FK20/TURKIYE/tr",
+        "tiers": {
+          "Numarasız": 50000,
+          "Öğrenci": 35000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "Numarasız": 50000,
+        "Öğrenci": 35000
+      },
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "biletix:6FK21": {
+      "event": {
+        "source": "Biletix",
+        "id": "6FK21",
+        "title": "Sinekli Bakkal",
+        "venue": "Çat Kapı Sahne",
+        "date": "2027-01-16T13:00:00Z",
+        "category": "Tiyatro",
+        "url": "https://www.biletix.com/etkinlik/6FK21/TURKIYE/tr",
+        "tiers": {
+          "Numarasız": 50000,
+          "Öğrenci": 35000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "Numarasız": 50000,
+        "Öğrenci": 35000
+      },
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "biletix:6FK22": {
+      "event": {
+        "source": "Biletix",
+        "id": "6FK22",
+        "title": "Jane Eyre",
+        "venue": "Çat Kapı Sahne",
+        "date": "2027-01-16T14:00:00Z",
+        "category": "Tiyatro",
+        "url": "https://www.biletix.com/etkinlik/6FK22/TURKIYE/tr",
+        "tiers": {
+          "Numarasız": 50000,
+          "Öğrenci": 35000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "Numarasız": 50000,
+        "Öğrenci": 35000
+      },
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "biletix:6FK23": {
+      "event": {
+        "source": "Biletix",
+        "id": "6FK23",
+        "title": "Madam Bovary",
+        "venue": "Çat Kapı Sahne",
+        "date": "2027-01-16T15:00:00Z",
+        "category": "Tiyatro",
+        "url": "https://www.biletix.com/etkinlik/6FK23/TURKIYE/tr",
+        "tiers": {
+          "Numarasız": 50000,
+          "Öğrenci": 35000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "Numarasız": 50000,
+        "Öğrenci": 35000
+      },
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "biletix:6FK24": {
+      "event": {
+        "source": "Biletix",
+        "id": "6FK24",
+        "title": "Vadideki Zambak",
+        "venue": "Çat Kapı Sahne",
+        "date": "2027-01-16T16:30:00Z",
+        "category": "Tiyatro",
+        "url": "https://www.biletix.com/etkinlik/6FK24/TURKIYE/tr",
+        "tiers": {
+          "Numarasız": 50000,
+          "Öğrenci": 35000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "Numarasız": 50000,
+        "Öğrenci": 35000
+      },
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "biletix:6FK25": {
+      "event": {
+        "source": "Biletix",
+        "id": "6FK25",
+        "title": "Aşk ve Gurur",
+        "venue": "Çat Kapı Sahne",
+        "date": "2027-01-16T17:30:00Z",
+        "category": "Tiyatro",
+        "url": "https://www.biletix.com/etkinlik/6FK25/TURKIYE/tr",
+        "tiers": {
+          "Numarasız": 50000,
+          "Öğrenci": 35000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "Numarasız": 50000,
+        "Öğrenci": 35000
+      },
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
     "biletix:6JB01": {
       "event": {
         "source": "Biletix",
@@ -1374,7 +1592,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 307,
+      "consecutive_failures": 308,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1382,13 +1600,13 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 35,
+      "last_count": 36,
       "last_error": null
     },
     "Biletix": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 6,
+      "last_count": 15,
       "last_error": null
     }
   },
