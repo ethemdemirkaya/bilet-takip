@@ -1590,16 +1590,16 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 311,
+      "consecutive_failures": 312,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
     },
     "Biletinial": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "alerted": false,
       "last_count": 36,
-      "last_error": null
+      "last_error": "istek başarısız: https://biletinial.com/tr-tr/tiyatro/kayseri: error sending request for url (https://biletinial.com/tr-tr/tiyatro/kayseri): operation timed out"
     },
     "Biletix": {
       "consecutive_failures": 0,
