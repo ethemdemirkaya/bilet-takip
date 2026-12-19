@@ -18,7 +18,7 @@
         "En uygun bilet": 135000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:7-kocali-hurmuz-muzikali@2027-01-22T23:00": {
       "event": {
@@ -56,7 +56,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:agustos-parki-dt@2026-12-27T17:00": {
       "event": {
@@ -96,7 +96,7 @@
         "En uygun bilet": 100000
       },
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:ahududu-ss@2027-03-28T23:30": {
       "event": {
@@ -136,7 +136,7 @@
         "En uygun bilet": 60000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T15:00": {
       "event": {
@@ -156,7 +156,7 @@
         "En uygun bilet": 60000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T16:00": {
       "event": {
@@ -196,7 +196,7 @@
         "En uygun bilet": 60000
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:alice-harikalar-diyarinda-kybm@2026-12-20T18:00": {
       "event": {
@@ -256,27 +256,7 @@
         "En uygun bilet": 40000
       },
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18"
-    },
-    "biletinial:bir-delinin-hatira-defteri-catkapi-@2027-01-16T22:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "bir-delinin-hatira-defteri-catkapi-@2027-01-16T22:00",
-        "title": "Bir Delinin Hatıra Defteri",
-        "venue": "Çat Kapı Sahne",
-        "date": "2027-01-16T22:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/bir-delinin-hatira-defteri-catkapi-",
-        "tiers": {
-          "En uygun bilet": 40000
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 40000
-      },
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-19"
     },
     "biletinial:bir-delinin-hatira-defteri-catkapi-@2027-01-17T19:00": {
       "event": {
@@ -296,27 +276,7 @@
         "En uygun bilet": 40000
       },
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18"
-    },
-    "biletinial:bir-delinin-hatira-defteri-catkapi-@2027-01-17T22:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "bir-delinin-hatira-defteri-catkapi-@2027-01-17T22:00",
-        "title": "Bir Delinin Hatıra Defteri",
-        "venue": "Çat Kapı Sahne",
-        "date": "2027-01-17T22:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/bir-delinin-hatira-defteri-catkapi-",
-        "tiers": {
-          "En uygun bilet": 40000
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 40000
-      },
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-19"
     },
     "biletinial:bir-delinin-hatira-defteri-duru-sanat@2026-12-26T18:00": {
       "event": {
@@ -336,7 +296,7 @@
         "En uygun bilet": 50000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:bir-garip-orhan-veli@2026-12-26T19:00": {
       "event": {
@@ -356,7 +316,7 @@
         "En uygun bilet": 40000
       },
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:bir-garip-orhan-veli@2026-12-27T19:00": {
       "event": {
@@ -376,7 +336,7 @@
         "En uygun bilet": 40000
       },
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:bir-idam-mahkumunun-son-gunu-duru@2026-12-26T20:00": {
       "event": {
@@ -396,27 +356,7 @@
         "En uygun bilet": 50000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
-    },
-    "biletinial:deli-bayrami-cat-kapi@2026-12-18T19:00": {
-      "event": {
-        "source": "Biletinial",
-        "id": "deli-bayrami-cat-kapi@2026-12-18T19:00",
-        "title": "Deli Bayramı",
-        "venue": "Çat Kapı Sahne",
-        "date": "2026-12-18T19:00:00+03:00",
-        "category": "Tiyatro",
-        "url": "https://biletinial.com/tr-tr/tiyatro/deli-bayrami-cat-kapi",
-        "tiers": {
-          "En uygun bilet": 35000
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "En uygun bilet": 35000
-      },
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:deli-bayrami-cat-kapi@2026-12-20T19:00": {
       "event": {
@@ -436,7 +376,7 @@
         "En uygun bilet": 35000
       },
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:deli-bayrami-cat-kapi@2027-01-10T19:00": {
       "event": {
@@ -456,7 +396,7 @@
         "En uygun bilet": 35000
       },
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:dt-mutfak-kafesten-bir-kus-uctu@2026-12-19T14:00": {
       "event": {
@@ -474,7 +414,7 @@
         "En uygun bilet": 10001
       },
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:haybeden-gercekustu-ask-kyb@2026-12-20T20:00": {
       "event": {
@@ -494,7 +434,7 @@
         "En uygun bilet": 72000
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:haybeden-gercekustu-ask-kyb@2026-12-20T23:00": {
       "event": {
@@ -534,7 +474,7 @@
         "En uygun bilet": 57200
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T15:00": {
       "event": {
@@ -554,7 +494,7 @@
         "En uygun bilet": 57200
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T16:00": {
       "event": {
@@ -594,7 +534,7 @@
         "En uygun bilet": 57200
       },
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:huysuz-palyaco-ve-sihirbaz@2026-12-20T18:00": {
       "event": {
@@ -654,7 +594,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-22T23:00": {
       "event": {
@@ -694,7 +634,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-23T23:00": {
       "event": {
@@ -734,7 +674,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-24T23:00": {
       "event": {
@@ -774,7 +714,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-25T23:00": {
       "event": {
@@ -814,7 +754,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-26T18:00": {
       "event": {
@@ -854,7 +794,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:kafesten-bir-kus-uctu-kayseri-dt@2026-12-26T23:00": {
       "event": {
@@ -894,7 +834,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:mechul-pasa@2027-01-15T20:00": {
       "event": {
@@ -914,7 +854,7 @@
         "En uygun bilet": 109600
       },
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:mechul-pasa@2027-01-15T23:00": {
       "event": {
@@ -954,7 +894,7 @@
         "En uygun bilet": 33600
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:sahane-pazar-sahnede@2026-12-23T20:30": {
       "event": {
@@ -1014,7 +954,7 @@
         "En uygun bilet": 28000
       },
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:super-kahramanlar@2026-12-26T15:00": {
       "event": {
@@ -1054,7 +994,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:yanlis-pencere-kayseri-dt@2027-01-02T20:00": {
       "event": {
@@ -1074,7 +1014,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:yanlis-pencere-kayseri-dt@2027-01-07T20:00": {
       "event": {
@@ -1094,7 +1034,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:yanlis-pencere-kayseri-dt@2027-01-08T20:00": {
       "event": {
@@ -1114,7 +1054,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:yanlis-pencere-kayseri-dt@2027-01-09T15:00": {
       "event": {
@@ -1134,7 +1074,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:yanlis-pencere-kayseri-dt@2027-01-09T20:00": {
       "event": {
@@ -1154,7 +1094,7 @@
         "En uygun bilet": 7001
       },
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:yeni-turku-fthaydnypm@2027-02-05T20:30": {
       "event": {
@@ -1174,7 +1114,7 @@
         "En uygun bilet": 175000
       },
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletinial:yeni-turku-fthaydnypm@2027-02-05T23:30": {
       "event": {
@@ -1216,7 +1156,7 @@
         "Protokol": 200000
       },
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:5KS04": {
       "event": {
@@ -1240,39 +1180,7 @@
         "4. Kategori": 150000
       },
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-18"
-    },
-    "biletix:5OZHG": {
-      "event": {
-        "source": "Biletix",
-        "id": "5OZHG",
-        "title": "Selami Şahin",
-        "venue": "EKM Erciyes Kültür Merkezi",
-        "date": "2026-12-18T17:30:00Z",
-        "category": "Konser",
-        "url": "https://www.biletix.com/etkinlik/5OZHG/TURKIYE/tr",
-        "tiers": {
-          "2. Kategori": 300000,
-          "3. Kategori": 245000,
-          "4. Kategori": 220000,
-          "5. Kategori": 165000,
-          "6. Kategori": 145000,
-          "7. Kategori": 125000,
-          "8. Kategori": 100000
-        },
-        "sold_out": false
-      },
-      "reference": {
-        "2. Kategori": 300000,
-        "3. Kategori": 245000,
-        "4. Kategori": 220000,
-        "5. Kategori": 165000,
-        "6. Kategori": 145000,
-        "7. Kategori": 125000,
-        "8. Kategori": 100000
-      },
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-19"
     },
     "biletix:5YHE3": {
       "event": {
@@ -1322,7 +1230,7 @@
         "3. Kategori": 175000
       },
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:6D715": {
       "event": {
@@ -1346,7 +1254,7 @@
         "3. Kategori": 133200
       },
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:6FK17": {
       "event": {
@@ -1368,7 +1276,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:6FK18": {
       "event": {
@@ -1390,7 +1298,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:6FK19": {
       "event": {
@@ -1412,7 +1320,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:6FK20": {
       "event": {
@@ -1434,7 +1342,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:6FK21": {
       "event": {
@@ -1456,7 +1364,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:6FK22": {
       "event": {
@@ -1478,7 +1386,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:6FK23": {
       "event": {
@@ -1500,7 +1408,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:6FK24": {
       "event": {
@@ -1522,7 +1430,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:6FK25": {
       "event": {
@@ -1544,7 +1452,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:6JB01": {
       "event": {
@@ -1574,7 +1482,7 @@
         "VIP": 150000
       },
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "biletix:6OR16": {
       "event": {
@@ -1600,7 +1508,7 @@
         "Protokol": 175000
       },
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     }
   },
   "initialized_sources": [
@@ -1610,7 +1518,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 314,
+      "consecutive_failures": 315,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
