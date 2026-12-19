@@ -1518,7 +1518,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 316,
+      "consecutive_failures": 317,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1538,5 +1538,5 @@
   },
   "telegram_offset": 770271864,
   "min_drop_percent_override": null,
-  "keepalive": "2026-12-12T03:55:48.690900651Z"
+  "keepalive": "2026-12-19T09:37:08.645880595Z"
 }
