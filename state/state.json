@@ -1564,6 +1564,30 @@
       "first_seen": "2026-10-26",
       "last_seen": "2026-12-19"
     },
+    "biletix:6MO26": {
+      "event": {
+        "source": "Biletix",
+        "id": "6MO26",
+        "title": "Kral Şakir - Uzaya Bir Bilet!",
+        "venue": "Kadir Has Gösteri ve Sanat Merkezi",
+        "date": "2027-02-07T11:00:00Z",
+        "category": "Çocuk/Aile",
+        "url": "https://www.biletix.com/etkinlik/6MO26/TURKIYE/tr",
+        "tiers": {
+          "1. Kategori": 125000,
+          "2. Kategori": 100000,
+          "3. Kategori": 85000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "1. Kategori": 125000,
+        "2. Kategori": 100000,
+        "3. Kategori": 85000
+      },
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
     "biletix:6OR16": {
       "event": {
         "source": "Biletix",
@@ -1598,7 +1622,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 318,
+      "consecutive_failures": 319,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
