@@ -596,6 +596,26 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-21"
     },
+    "biletinial:kral-sakir-uzaya-bir-bilet@2027-02-07T14:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "kral-sakir-uzaya-bir-bilet@2027-02-07T14:00",
+        "title": "Kral Şakir: Uzaya Bir Bilet",
+        "venue": "Kayseri Kadir Has Kongre Merkezi",
+        "date": "2027-02-07T14:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/kral-sakir-uzaya-bir-bilet",
+        "tiers": {
+          "En uygun bilet": 85000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 85000
+      },
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
     "biletinial:mechul-pasa@2027-01-15T20:00": {
       "event": {
         "source": "Biletinial",
@@ -606,12 +626,12 @@
         "category": "Tiyatro",
         "url": "https://biletinial.com/tr-tr/tiyatro/mechul-pasa",
         "tiers": {
-          "En uygun bilet": 109600
+          "En uygun bilet": 219200
         },
         "sold_out": false
       },
       "reference": {
-        "En uygun bilet": 109600
+        "En uygun bilet": 219200
       },
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-21"
@@ -695,6 +715,26 @@
       },
       "first_seen": "2026-11-06",
       "last_seen": "2026-12-14"
+    },
+    "biletinial:soner-sarikabadayi@2027-04-09T21:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "soner-sarikabadayi@2027-04-09T21:00",
+        "title": "Soner Sarıkabadayı",
+        "venue": "Kayseri Erciyes Kültür Merkezi",
+        "date": "2027-04-09T21:00:00+03:00",
+        "category": "Konser",
+        "url": "https://biletinial.com/tr-tr/muzik/soner-sarikabadayi",
+        "tiers": {
+          "En uygun bilet": 115000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 115000
+      },
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
     },
     "biletinial:super-kahramanlar@2026-12-26T12:00": {
       "event": {
@@ -1271,6 +1311,38 @@
       },
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-21"
+    },
+    "biletix:6PDNB": {
+      "event": {
+        "source": "Biletix",
+        "id": "6PDNB",
+        "title": "Soner Sarıkabadayı",
+        "venue": "EKM Erciyes Kültür Merkezi",
+        "date": "2027-04-09T18:00:00Z",
+        "category": "Konser",
+        "url": "https://www.biletix.com/etkinlik/6PDNB/TURKIYE/tr",
+        "tiers": {
+          "1. Kategori": 340000,
+          "2. Kategori": 285000,
+          "3. Kategori": 240000,
+          "4. Kategori": 175000,
+          "5. Kategori": 140000,
+          "6. Kategori": 115000,
+          "Protokol": 390000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "1. Kategori": 340000,
+        "2. Kategori": 285000,
+        "3. Kategori": 240000,
+        "4. Kategori": 175000,
+        "5. Kategori": 140000,
+        "6. Kategori": 115000,
+        "Protokol": 390000
+      },
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
     }
   },
   "initialized_sources": [
@@ -1280,21 +1352,21 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 327,
+      "consecutive_failures": 328,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
     },
     "Biletinial": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 31,
-      "last_error": "istek başarısız: https://biletinial.com/tr-tr/tiyatro/kayseri: error sending request for url (https://biletinial.com/tr-tr/tiyatro/kayseri): operation timed out"
+      "last_count": 33,
+      "last_error": null
     },
     "Biletix": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 15,
+      "last_count": 16,
       "last_error": null
     }
   },
