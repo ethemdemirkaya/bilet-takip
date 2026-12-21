@@ -958,7 +958,7 @@
         "4. Kategori": 150000
       },
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:5YHE3": {
       "event": {
@@ -1008,7 +1008,7 @@
         "3. Kategori": 175000
       },
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6D715": {
       "event": {
@@ -1032,7 +1032,7 @@
         "3. Kategori": 133200
       },
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6FK17": {
       "event": {
@@ -1054,7 +1054,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6FK18": {
       "event": {
@@ -1076,7 +1076,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6FK19": {
       "event": {
@@ -1098,7 +1098,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6FK20": {
       "event": {
@@ -1120,7 +1120,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6FK21": {
       "event": {
@@ -1142,7 +1142,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6FK22": {
       "event": {
@@ -1164,7 +1164,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6FK23": {
       "event": {
@@ -1186,7 +1186,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6FK24": {
       "event": {
@@ -1208,7 +1208,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6FK25": {
       "event": {
@@ -1230,7 +1230,7 @@
         "Öğrenci": 35000
       },
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6JB01": {
       "event": {
@@ -1260,7 +1260,7 @@
         "VIP": 150000
       },
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6MO26": {
       "event": {
@@ -1284,7 +1284,7 @@
         "3. Kategori": 85000
       },
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6OR16": {
       "event": {
@@ -1310,7 +1310,7 @@
         "Protokol": 175000
       },
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "biletix:6PDNB": {
       "event": {
@@ -1342,7 +1342,7 @@
         "Protokol": 390000
       },
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     }
   },
   "initialized_sources": [
@@ -1352,16 +1352,16 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 328,
+      "consecutive_failures": 329,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
     },
     "Biletinial": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "alerted": false,
       "last_count": 33,
-      "last_error": null
+      "last_error": "istek başarısız: https://biletinial.com/tr-tr/tiyatro/kayseri: error sending request for url (https://biletinial.com/tr-tr/tiyatro/kayseri): operation timed out"
     },
     "Biletix": {
       "consecutive_failures": 0,
