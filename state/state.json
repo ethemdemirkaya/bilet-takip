@@ -78,6 +78,66 @@
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-14"
     },
+    "biletinial:agustos-parki-dt@2027-01-12T11:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "agustos-parki-dt@2027-01-12T11:00",
+        "title": "AĞUSTOS PARKI (Filozof Çocuklar Projesi)",
+        "venue": "Kayseri DT Fuaye Sahnesi",
+        "date": "2027-01-12T11:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/agustos-parki-dt",
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 7001
+      },
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "biletinial:agustos-parki-dt@2027-01-13T14:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "agustos-parki-dt@2027-01-13T14:00",
+        "title": "AĞUSTOS PARKI (Filozof Çocuklar Projesi)",
+        "venue": "Kayseri DT Fuaye Sahnesi",
+        "date": "2027-01-13T14:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/agustos-parki-dt",
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 7001
+      },
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "biletinial:agustos-parki-dt@2027-01-17T14:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "agustos-parki-dt@2027-01-17T14:00",
+        "title": "AĞUSTOS PARKI (Filozof Çocuklar Projesi)",
+        "venue": "Kayseri DT Fuaye Sahnesi",
+        "date": "2027-01-17T14:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/agustos-parki-dt",
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 7001
+      },
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
     "biletinial:ahududu-ss@2027-03-28T20:30": {
       "event": {
         "source": "Biletinial",
@@ -318,6 +378,86 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-22"
     },
+    "biletinial:dugun-ya-da-davul-kayseri-dt@2027-01-14T20:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "dugun-ya-da-davul-kayseri-dt@2027-01-14T20:00",
+        "title": "DÜĞÜN YA DA DAVUL",
+        "venue": "Kayseri Devlet Tiyatrosu Sahnesi",
+        "date": "2027-01-14T20:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/dugun-ya-da-davul-kayseri-dt",
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 7001
+      },
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "biletinial:dugun-ya-da-davul-kayseri-dt@2027-01-15T20:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "dugun-ya-da-davul-kayseri-dt@2027-01-15T20:00",
+        "title": "DÜĞÜN YA DA DAVUL",
+        "venue": "Kayseri Devlet Tiyatrosu Sahnesi",
+        "date": "2027-01-15T20:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/dugun-ya-da-davul-kayseri-dt",
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 7001
+      },
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "biletinial:dugun-ya-da-davul-kayseri-dt@2027-01-16T15:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "dugun-ya-da-davul-kayseri-dt@2027-01-16T15:00",
+        "title": "DÜĞÜN YA DA DAVUL",
+        "venue": "Kayseri Devlet Tiyatrosu Sahnesi",
+        "date": "2027-01-16T15:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/dugun-ya-da-davul-kayseri-dt",
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 7001
+      },
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "biletinial:dugun-ya-da-davul-kayseri-dt@2027-01-16T20:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "dugun-ya-da-davul-kayseri-dt@2027-01-16T20:00",
+        "title": "DÜĞÜN YA DA DAVUL",
+        "venue": "Kayseri Devlet Tiyatrosu Sahnesi",
+        "date": "2027-01-16T20:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/dugun-ya-da-davul-kayseri-dt",
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 7001
+      },
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
     "biletinial:haybeden-gercekustu-ask-kyb@2027-03-21T20:00": {
       "event": {
         "source": "Biletinial",
@@ -423,10 +563,8 @@
         "date": "2026-12-24T20:00:00+03:00",
         "category": "Tiyatro",
         "url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
-        "tiers": {
-          "En uygun bilet": 7001
-        },
-        "sold_out": false
+        "tiers": {},
+        "sold_out": true
       },
       "reference": {
         "En uygun bilet": 7001
@@ -463,8 +601,10 @@
         "date": "2026-12-25T20:00:00+03:00",
         "category": "Tiyatro",
         "url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
-        "tiers": {},
-        "sold_out": true
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
       },
       "reference": {
         "En uygun bilet": 7001
@@ -606,6 +746,26 @@
         "En uygun bilet": 85000
       },
       "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22"
+    },
+    "biletinial:masal-gulleri-kayseri-dt@2027-01-12T14:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "masal-gulleri-kayseri-dt@2027-01-12T14:00",
+        "title": "MASAL GÜLLERİ",
+        "venue": "Kayseri DT Fuaye Sahnesi",
+        "date": "2027-01-12T14:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/masal-gulleri-kayseri-dt",
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 7001
+      },
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
     },
     "biletinial:mechul-pasa@2027-01-15T20:00": {
@@ -1344,7 +1504,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 330,
+      "consecutive_failures": 331,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1352,7 +1512,7 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 33,
+      "last_count": 41,
       "last_error": null
     },
     "Biletix": {
