@@ -288,12 +288,12 @@
         "category": "Tiyatro",
         "url": "https://biletinial.com/tr-tr/tiyatro/bir-delinin-hatira-defteri-duru-sanat",
         "tiers": {
-          "En uygun bilet": 50000
+          "En uygun bilet": 56000
         },
         "sold_out": false
       },
       "reference": {
-        "En uygun bilet": 50000
+        "En uygun bilet": 56000
       },
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-22"
@@ -458,6 +458,26 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
     },
+    "biletinial:eser-yenenler-ile-itiraf-et@2027-02-01T20:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "eser-yenenler-ile-itiraf-et@2027-02-01T20:00",
+        "title": "Eser Yenenler ile İtiraf Et",
+        "venue": "Kayseri Kadir Has Kongre Merkezi",
+        "date": "2027-02-01T20:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/eser-yenenler-ile-itiraf-et",
+        "tiers": {
+          "En uygun bilet": 150000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 150000
+      },
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
     "biletinial:haybeden-gercekustu-ask-kyb@2027-03-21T20:00": {
       "event": {
         "source": "Biletinial",
@@ -487,8 +507,10 @@
         "date": "2026-12-22T20:00:00+03:00",
         "category": "Tiyatro",
         "url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
-        "tiers": {},
-        "sold_out": true
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
       },
       "reference": {
         "En uygun bilet": 7001
@@ -563,8 +585,10 @@
         "date": "2026-12-24T20:00:00+03:00",
         "category": "Tiyatro",
         "url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
-        "tiers": {},
-        "sold_out": true
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
       },
       "reference": {
         "En uygun bilet": 7001
@@ -1504,7 +1528,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 331,
+      "consecutive_failures": 332,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1512,7 +1536,7 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 41,
+      "last_count": 42,
       "last_error": null
     },
     "Biletix": {
