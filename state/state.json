@@ -298,6 +298,26 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-24"
     },
+    "biletinial:bir-delinin-hatira-defteri-duru-sanat@2027-01-16T18:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "bir-delinin-hatira-defteri-duru-sanat@2027-01-16T18:00",
+        "title": "Bir Delinin Hatıra Defteri",
+        "venue": "Tekne Sahne Kültür Merkezi",
+        "date": "2027-01-16T18:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/bir-delinin-hatira-defteri-duru-sanat",
+        "tiers": {
+          "En uygun bilet": 56000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 56000
+      },
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
     "biletinial:bir-garip-orhan-veli@2026-12-26T19:00": {
       "event": {
         "source": "Biletinial",
@@ -356,6 +376,26 @@
         "En uygun bilet": 50000
       },
       "first_seen": "2026-12-17",
+      "last_seen": "2026-12-24"
+    },
+    "biletinial:bir-idam-mahkumunun-son-gunu-duru@2027-01-16T20:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "bir-idam-mahkumunun-son-gunu-duru@2027-01-16T20:00",
+        "title": "Bir İdam Mahkumunun Son Günü",
+        "venue": "Tekne Sahne Kültür Merkezi",
+        "date": "2027-01-16T20:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/bir-idam-mahkumunun-son-gunu-duru",
+        "tiers": {
+          "En uygun bilet": 50000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 50000
+      },
+      "first_seen": "2026-12-24",
       "last_seen": "2026-12-24"
     },
     "biletinial:deli-bayrami-cat-kapi@2027-01-10T19:00": {
@@ -507,8 +547,10 @@
         "date": "2026-12-24T20:00:00+03:00",
         "category": "Tiyatro",
         "url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
-        "tiers": {},
-        "sold_out": true
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
       },
       "reference": {
         "En uygun bilet": 7001
@@ -688,6 +730,26 @@
         "En uygun bilet": 85000
       },
       "first_seen": "2026-12-21",
+      "last_seen": "2026-12-24"
+    },
+    "biletinial:kral-sakir-uzaya-bir-bilet@2027-02-07T14:01": {
+      "event": {
+        "source": "Biletinial",
+        "id": "kral-sakir-uzaya-bir-bilet@2027-02-07T14:01",
+        "title": "Kral Şakir: Uzaya Bir Bilet",
+        "venue": "Kayseri Kadir Has Kongre Merkezi",
+        "date": "2027-02-07T14:01:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/kral-sakir-uzaya-bir-bilet",
+        "tiers": {
+          "En uygun bilet": 105000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 105000
+      },
+      "first_seen": "2026-12-24",
       "last_seen": "2026-12-24"
     },
     "biletinial:masal-gulleri-kayseri-dt@2027-01-12T14:00": {
@@ -1336,16 +1398,16 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 339,
+      "consecutive_failures": 340,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
     },
     "Biletinial": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 40,
-      "last_error": "istek başarısız: https://biletinial.com/tr-tr/tiyatro/kayseri: error sending request for url (https://biletinial.com/tr-tr/tiyatro/kayseri): operation timed out"
+      "last_count": 41,
+      "last_error": null
     },
     "Biletix": {
       "consecutive_failures": 0,
