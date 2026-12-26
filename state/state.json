@@ -585,8 +585,10 @@
         "date": "2026-12-26T20:00:00+03:00",
         "category": "Tiyatro",
         "url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
-        "tiers": {},
-        "sold_out": true
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
       },
       "reference": {
         "En uygun bilet": 7001
@@ -1320,7 +1322,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 347,
+      "consecutive_failures": 348,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1328,7 +1330,7 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 39,
+      "last_count": 37,
       "last_error": null
     },
     "Biletix": {
@@ -1340,5 +1342,5 @@
   },
   "telegram_offset": 770271864,
   "min_drop_percent_override": null,
-  "keepalive": "2026-12-19T09:37:08.645880595Z"
+  "keepalive": "2026-12-26T14:17:34.481004175Z"
 }
