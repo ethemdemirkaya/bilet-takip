@@ -1322,7 +1322,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 348,
+      "consecutive_failures": 349,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1330,7 +1330,7 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 37,
+      "last_count": 35,
       "last_error": null
     },
     "Biletix": {
