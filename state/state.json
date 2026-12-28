@@ -997,6 +997,34 @@
       },
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-28"
+    },
+    "biletix:6RG24": {
+      "event": {
+        "source": "Biletix",
+        "id": "6RG24",
+        "title": "Anadolu Ateşi",
+        "venue": "EKM Erciyes Kültür Merkezi",
+        "date": "2027-02-05T17:30:00Z",
+        "category": "Tiyatro",
+        "url": "https://www.biletix.com/etkinlik/6RG24/TURKIYE/tr",
+        "tiers": {
+          "1. Kategori": 330000,
+          "2. Kategori": 280000,
+          "3. Kategori": 225000,
+          "4. Kategori": 165000,
+          "Protokol": 385000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "1. Kategori": 330000,
+        "2. Kategori": 280000,
+        "3. Kategori": 225000,
+        "4. Kategori": 165000,
+        "Protokol": 385000
+      },
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
     }
   },
   "initialized_sources": [
@@ -1006,7 +1034,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 356,
+      "consecutive_failures": 357,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1020,7 +1048,7 @@
     "Biletix": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 15,
+      "last_count": 16,
       "last_error": null
     }
   },
