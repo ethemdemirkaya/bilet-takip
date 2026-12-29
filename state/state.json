@@ -640,6 +640,26 @@
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-29"
     },
+    "biletix:6AMOF": {
+      "event": {
+        "source": "Biletix",
+        "id": "6AMOF",
+        "title": "Redd",
+        "venue": "Kayseri Bahçeşehir Koleji",
+        "date": "2027-04-17T17:00:00Z",
+        "category": "Konser",
+        "url": "https://www.biletix.com/etkinlik/6AMOF/TURKIYE/tr",
+        "tiers": {
+          "1. Kategori": 199900
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "1. Kategori": 199900
+      },
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
     "biletix:6BY12": {
       "event": {
         "source": "Biletix",
@@ -674,16 +694,16 @@
         "category": "Tiyatro",
         "url": "https://www.biletix.com/etkinlik/6D715/TURKIYE/tr",
         "tiers": {
-          "1. Kategori": 176000,
-          "2. Kategori": 154000,
-          "3. Kategori": 133200
+          "1. Kategori": 152000,
+          "2. Kategori": 133000,
+          "3. Kategori": 115200
         },
         "sold_out": false
       },
       "reference": {
-        "1. Kategori": 176000,
-        "2. Kategori": 154000,
-        "3. Kategori": 133200
+        "1. Kategori": 152000,
+        "2. Kategori": 133000,
+        "3. Kategori": 115200
       },
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-29"
@@ -1034,7 +1054,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 359,
+      "consecutive_failures": 360,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1048,7 +1068,7 @@
     "Biletix": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 16,
+      "last_count": 17,
       "last_error": null
     }
   },
