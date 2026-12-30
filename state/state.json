@@ -420,6 +420,26 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-30"
     },
+    "biletinial:ilker-ayrikla-gercekler-acidir@2027-03-25T20:30": {
+      "event": {
+        "source": "Biletinial",
+        "id": "ilker-ayrikla-gercekler-acidir@2027-03-25T20:30",
+        "title": "İlker Ayrık’la Gerçekler Acıdır",
+        "venue": "Kayseri Erciyes Kültür Merkezi",
+        "date": "2027-03-25T20:30:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/ilker-ayrikla-gercekler-acidir",
+        "tiers": {
+          "En uygun bilet": 86700
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 86700
+      },
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
     "biletinial:kayip-renkler-dt@2027-01-10T14:00": {
       "event": {
         "source": "Biletinial",
@@ -1092,7 +1112,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 363,
+      "consecutive_failures": 364,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1100,7 +1120,7 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 34,
+      "last_count": 35,
       "last_error": null
     },
     "Biletix": {
