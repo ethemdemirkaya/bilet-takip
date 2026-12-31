@@ -278,6 +278,66 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-31"
     },
+    "biletinial:buyuk-afrika-sirki@2027-01-26T13:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "buyuk-afrika-sirki@2027-01-26T13:00",
+        "title": "Büyük Afrika Sirki",
+        "venue": "Kayseri Erciyes Kültür Merkezi Turkuaz Salon",
+        "date": "2027-01-26T13:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/buyuk-afrika-sirki",
+        "tiers": {
+          "En uygun bilet": 80000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 80000
+      },
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    "biletinial:buyuk-afrika-sirki@2027-01-26T15:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "buyuk-afrika-sirki@2027-01-26T15:00",
+        "title": "Büyük Afrika Sirki",
+        "venue": "Kayseri Erciyes Kültür Merkezi Turkuaz Salon",
+        "date": "2027-01-26T15:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/buyuk-afrika-sirki",
+        "tiers": {
+          "En uygun bilet": 80000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 80000
+      },
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    "biletinial:buyuk-afrika-sirki@2027-01-26T17:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "buyuk-afrika-sirki@2027-01-26T17:00",
+        "title": "Büyük Afrika Sirki",
+        "venue": "Kayseri Erciyes Kültür Merkezi Turkuaz Salon",
+        "date": "2027-01-26T17:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/buyuk-afrika-sirki",
+        "tiers": {
+          "En uygun bilet": 80000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 80000
+      },
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
     "biletinial:deli-bayrami-cat-kapi@2027-01-10T19:00": {
       "event": {
         "source": "Biletinial",
@@ -418,6 +478,26 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-31"
     },
+    "biletinial:hijyenik-asklar-tiyatro-oyunu@2027-01-26T20:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "hijyenik-asklar-tiyatro-oyunu@2027-01-26T20:00",
+        "title": "Hijyenik Aşklar Tiyatro Oyunu",
+        "venue": "Kayseri Erciyes Kültür Merkezi Turkuaz Salon",
+        "date": "2027-01-26T20:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/hijyenik-asklar-tiyatro-oyunu",
+        "tiers": {
+          "En uygun bilet": 92000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 92000
+      },
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
     "biletinial:ilker-ayrikla-gercekler-acidir@2027-03-25T20:30": {
       "event": {
         "source": "Biletinial",
@@ -496,6 +576,46 @@
         "En uygun bilet": 115000
       },
       "first_seen": "2026-12-24",
+      "last_seen": "2026-12-31"
+    },
+    "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2027-01-02T15:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "leenanein-guzellik-kralicesi-kayseri-dt@2027-01-02T15:00",
+        "title": "LEENANE'İN GÜZELLİK KRALİÇESİ - KAYSERİ DT",
+        "venue": "Kayseri Devlet Tiyatrosu Sahnesi",
+        "date": "2027-01-02T15:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/leenanein-guzellik-kralicesi-kayseri-dt",
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 7001
+      },
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    "biletinial:leenanein-guzellik-kralicesi-kayseri-dt@2027-01-02T20:00": {
+      "event": {
+        "source": "Biletinial",
+        "id": "leenanein-guzellik-kralicesi-kayseri-dt@2027-01-02T20:00",
+        "title": "LEENANE'İN GÜZELLİK KRALİÇESİ - KAYSERİ DT",
+        "venue": "Kayseri Devlet Tiyatrosu Sahnesi",
+        "date": "2027-01-02T20:00:00+03:00",
+        "category": "Tiyatro",
+        "url": "https://biletinial.com/tr-tr/tiyatro/leenanein-guzellik-kralicesi-kayseri-dt",
+        "tiers": {
+          "En uygun bilet": 7001
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "En uygun bilet": 7001
+      },
+      "first_seen": "2026-12-31",
       "last_seen": "2026-12-31"
     },
     "biletinial:masal-gulleri-kayseri-dt@2027-01-12T14:00": {
@@ -972,24 +1092,44 @@
         "category": "Konser",
         "url": "https://www.biletix.com/etkinlik/6JB01/TURKIYE/tr",
         "tiers": {
-          "1. Kategori": 125000,
-          "2. Kategori": 100000,
-          "3. Kategori": 75000,
-          "4. Kategori": 62500,
-          "5. Kategori": 50000,
-          "VIP": 150000
+          "1. Kategori": 250000,
+          "2. Kategori": 200000,
+          "3. Kategori": 150000,
+          "4. Kategori": 125000,
+          "5. Kategori": 100000,
+          "VIP": 300000
         },
         "sold_out": false
       },
       "reference": {
-        "1. Kategori": 125000,
-        "2. Kategori": 100000,
-        "3. Kategori": 75000,
-        "4. Kategori": 62500,
-        "5. Kategori": 50000,
-        "VIP": 150000
+        "1. Kategori": 250000,
+        "2. Kategori": 200000,
+        "3. Kategori": 150000,
+        "4. Kategori": 125000,
+        "5. Kategori": 100000,
+        "VIP": 300000
       },
       "first_seen": "2026-10-26",
+      "last_seen": "2026-12-31"
+    },
+    "biletix:6KYB4": {
+      "event": {
+        "source": "Biletix",
+        "id": "6KYB4",
+        "title": "Büyük Afrika Sirki",
+        "venue": "EKM Erciyes Kültür Merkezi",
+        "date": "2027-01-26T10:00:00Z",
+        "category": "Çocuk/Aile",
+        "url": "https://www.biletix.com/etkinlik/6KYB4/TURKIYE/tr",
+        "tiers": {
+          "Salon": 80000
+        },
+        "sold_out": false
+      },
+      "reference": {
+        "Salon": 80000
+      },
+      "first_seen": "2026-12-31",
       "last_seen": "2026-12-31"
     },
     "biletix:6MO26": {
@@ -1110,7 +1250,7 @@
   ],
   "health": {
     "Bubilet": {
-      "consecutive_failures": 367,
+      "consecutive_failures": 368,
       "alerted": true,
       "last_count": 24,
       "last_error": "Cloudflare bot koruması engelledi (403 Forbidden): https://www.bubilet.com.tr/kayseri"
@@ -1118,13 +1258,13 @@
     "Biletinial": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 35,
+      "last_count": 39,
       "last_error": null
     },
     "Biletix": {
       "consecutive_failures": 0,
       "alerted": false,
-      "last_count": 17,
+      "last_count": 18,
       "last_error": null
     }
   },
